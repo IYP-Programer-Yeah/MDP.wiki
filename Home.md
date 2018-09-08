@@ -149,5 +149,5 @@ namespace Test
 	};
 }
 ```
-# Messages
+## Messages
 Any object of any type can be passed as a message. It is to be noticed that the messages are passed as constant Lvalue references. The modules that are to process the message are inferred by the type of the message. This means every module that has a message processor that is capable of processing a message of certain type, will receive the message.
