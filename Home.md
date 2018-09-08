@@ -13,4 +13,5 @@ The messenger handles the message passing to and between modules. Each messaging
 namespace Test
 {
 	typedef Messenger::Messenger<Test::ModuleA, Test::ModuleB> TestMessenger; //The specialization of Messenger for our use with proper modules.
-}```
+}
+```
