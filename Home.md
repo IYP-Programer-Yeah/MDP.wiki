@@ -19,7 +19,7 @@ namespace Test
 	typedef Messenger::Messenger<Test::ModuleA, Test::ModuleB> TestMessenger;
 }
 ```
-The following example demonstrates the instantiation of a messenger and the process of passing a message to messenger. It also demonstrates an access to module. The access to a module is done via the index of the module using the get_module method as demonstrated below.
+The following example demonstrates the instantiation of a messenger and the process of passing a message to it. It also demonstrates an access to module. The access to a module is done via the index of the module using the get_module method as demonstrated below.
 ```cpp
 // Includes the Test::TestMessenger type for the messenger.
 #include "test-messenger.inl"
